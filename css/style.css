@@ -15,7 +15,7 @@
 .navbar img {
 	width: 152px;
 	height: 18px;
-	margin-left: 20px;
+	margin-left: 25px;
 }
 
 .navbar button li {
@@ -66,7 +66,7 @@
 
 .cmnt {
 	position: absolute;
-	z-index: 3;
+	z-index: 12;
 	top: -110%;
 	left: 10%;
 	width: 30%;
@@ -93,7 +93,7 @@
 }
 
 .handbushes img {
-	position: fixed;
+	position: absolute;
 	bottom: -1000px;
 	z-index: 6;
 	animation: handbushes 3s ease-out 2.5s 1 forwards;
@@ -146,11 +146,9 @@
 	height: 300px;
 	z-index: 9;
 	animation: grass2 1s ease-in 1.8s 1 forwards;
-	transition: all;
 }
 
 @keyframes cloud {
-	
 	0% {
 		left: -100%;
 	}
@@ -326,6 +324,6 @@
 	}
 
 	100% {
-		top: 25px;
+		top: 30px;
 	}
 }
